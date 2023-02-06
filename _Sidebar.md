@@ -7,4 +7,4 @@
 - [FE 컨벤션](https://easy-rhubarb-989.notion.site/FE-2bc5793ff904446f99aff127d785faea)
 
 # 📑 기획
-- 기능명세서
+- [기능명세서](https://www.figma.com/file/ed6IwuQu2SBc4w9wYGwMC8/Untitled?node-id=1%3A5&t=Roh5PC890p1vTZLr-4)
