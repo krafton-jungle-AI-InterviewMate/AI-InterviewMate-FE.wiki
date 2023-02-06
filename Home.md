@@ -1,0 +1,28 @@
+# InterviewMate
+<p align="center">
+<img src="https://user-images.githubusercontent.com/54733637/217025951-92e14b51-e46b-45b6-91f1-b0deeafafe1f.svg" alt="interviewmate logo" />
+<br />
+인터뷰메이트의 프로젝트 진행 과정에 대한 기록입니다.
+<br />
+(2/3 - 3/11)
+</p>
+
+## 🤖 팀원
+- 김기태([@rlarlxo2323](https://github.com/rlarlxo2323))
+- 박형기([@Denia-park](https://github.com/Denia-park))
+- 안예인([@ahnanne](https://github.com/ahnanne))
+- 안제민([@KKamjangE](https://github.com/KKamjangE))
+- 최황석([@choihs0457](https://github.com/choihs0457))
+
+## 🤖 회의 기록
+> 매주 월, 목 - 스프린트 계획 회의 / 그 외 - 스크럼 회의
+### 2월
+|일|월|화|수|목|금|토|
+|------|---|---|---|---|---|---|
+||||1|2|[3](https://easy-rhubarb-989.notion.site/2-3-b87ffed7e46a4b02ac5cee16ca784b4d)|4|
+|5|6|7|8|9|10|11|
+|12|13|14|15|16|17|18|
+|19|20|21|22|23|24|25|
+|26|27|28|||||
+
+
