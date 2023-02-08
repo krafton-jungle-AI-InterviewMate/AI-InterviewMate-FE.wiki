@@ -20,7 +20,7 @@
 |일|월|화|수|목|금|토|
 |------|---|---|---|---|---|---|
 ||||1|2|[3](https://easy-rhubarb-989.notion.site/2-3-b87ffed7e46a4b02ac5cee16ca784b4d)|4|
-|5|[6](https://easy-rhubarb-989.notion.site/2-6-6144fbd82aa6495496c6501732a4e49f)|[7](https://easy-rhubarb-989.notion.site/2-7-d8cfceb661014deda6fad0ed35c09a58)|8|9|10|11|
+|5|[6](https://easy-rhubarb-989.notion.site/2-6-6144fbd82aa6495496c6501732a4e49f)|[7](https://easy-rhubarb-989.notion.site/2-7-d8cfceb661014deda6fad0ed35c09a58)|[8](https://easy-rhubarb-989.notion.site/2-8-7e03c4c2ab614559b8a582e70820ddeb)|9|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|25|
 |26|27|28|||||
