@@ -5,6 +5,7 @@
 - [프로젝트 협업 방식](https://easy-rhubarb-989.notion.site/2-3-b87ffed7e46a4b02ac5cee16ca784b4d)
 - [FE/BE 공통 컨벤션](https://easy-rhubarb-989.notion.site/FE-BE-c87143221f1a4509a606862c8f828c98)
 - [FE 컨벤션](https://easy-rhubarb-989.notion.site/FE-2bc5793ff904446f99aff127d785faea)
+- [BE 컨벤션](https://easy-rhubarb-989.notion.site/BE-a8b40c5409d9421bbf133249bf1aa92a)
 
 # 📑 기획
 - [기능명세서](https://www.figma.com/file/ed6IwuQu2SBc4w9wYGwMC8/Untitled?node-id=1%3A5&t=Roh5PC890p1vTZLr-4)
