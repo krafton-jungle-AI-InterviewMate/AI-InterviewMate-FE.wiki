@@ -13,3 +13,4 @@
 
 # 🧑🏻‍🏫 학습 내용 공유
 - [React Router v6](https://easy-rhubarb-989.notion.site/React-Router-v6-14d4918d6c6a4fc49ee02540a5d6e151)
+- [SpeechRecognition](https://easy-rhubarb-989.notion.site/Web-Speech-API-81d492e8af514a3fb865e90d82ccbc8d)
